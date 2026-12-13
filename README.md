@@ -2,7 +2,7 @@
 
 Ứng dụng web tiếng Việt thuần HTML/CSS/JavaScript (không cần cài đặt thư viện hay bước build), hỗ trợ giao diện Sáng/Tối và tối ưu cho cả máy tính lẫn điện thoại.
 
-**Trải nghiệm trực tuyến:** https://fitvita.up.railway.app
+**Trải nghiệm trực tuyến:** https://syndeptrai.github.io/fitvita-health-tracker/
 
 ## Tính năng chính
 - **Đánh giá chỉ số cơ thể theo giới tính:** Tính BMI (chuẩn Châu Á phân tách riêng ngưỡng Nam & Nữ), tỷ lệ mỡ cơ thể ước tính (Deurenberg), BMR, TDEE, cân nặng lý tưởng và thước đo màu 4 mức tự động điều chỉnh theo giới tính.
